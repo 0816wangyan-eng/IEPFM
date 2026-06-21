@@ -18,9 +18,9 @@ The optimal hyperparameters for the model are shown in the table below:
 
 |Dataset|num\_experts|ssl\_tau| ssl\_reg |reg\_weight|lr| scale |layer|
 |:-:|:-:|:-:|:--------:|:-:|:-:|:-----:|:-:|
-|Tmall|18|1.0|   0.01   |1e-3|3e-4| 0.001 |2|
-|Taobao|22|0.9|   0.1    |1e-3|3e-4|  0.1  |3|
-|Yelp|10|0.6|   0.1    |1e-3|3e-4|   1   |2|
+|Tmall|14|0.9|   0.01   |1e-3|3e-4| 0.01 |2|
+|Taobao|22|0.7|   0.1    |1e-3|3e-4|  0.1  |3|
+|Yelp|10|0.7|   0.1    |1e-3|3e-4|   1   |2|
 
 
 
